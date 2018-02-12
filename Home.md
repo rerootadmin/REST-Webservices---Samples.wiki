@@ -10,3 +10,7 @@ In REST architecture, a REST Server provides access to resources and REST client
 Ans. REST architecture treats every content as a resource. These resources can be either text files, HTML pages, images, videos or dynamic business data.
 
 REST Server provides access to resources and REST client accesses and modifies these resources. Here each resource is identified by URIs/ global IDs.
+
+**Which protocol is used by RESTful web services?**
+
+Ans. RESTful web services make use of HTTP protocol as a medium of communication between client and server.
