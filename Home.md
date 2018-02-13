@@ -54,3 +54,11 @@ What are the tools available for testing web services?
 RESTful web services.
 2. Poster for Firefox browser.
 3. The Postman extension for Chrome.
+
+**Can you tell us which Java API helps in developing a RESTFul web service?**
+
+Ans. There are many frameworks and libraries available that a developer can use to create RESTful web services in Java. For example, the JAX-RS library is a standard way to develop a REST web service.
+
+Also, Jersey is another most popular implementations of JAX-RS which offers more than what the specs recommend. There are others like RESTEasy, RESTlet, and Apache CFX.
+
+If you like Scala, then you should be using Play framework to develop RESTful web services.
