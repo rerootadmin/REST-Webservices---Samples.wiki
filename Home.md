@@ -1,5 +1,4 @@
-REST API Interview Q&A
-****Q-1. Explain REST?****
+**Q-1. Explain REST?**
 
 Ans. REST stands for Representational State Transfer. REST is an architectural style of developing web services which take advantage of the ubiquity of HTTP protocol and leverages HTTP method to define actions. It revolves around resource where every component is a resource which can be accessed by a common interface using HTTP standard methods.
 
@@ -50,3 +49,8 @@ Ans. There are a few HTTP methods in REST which are more popular.
 4. DELETE – It removes the resource at the request-URL.
 5. OPTIONS -It indicates the supported techniques.
 6. HEAD – It returns meta information about the request URL.
+
+What are the tools available for testing web services?
+RESTful web services.
+2. Poster for Firefox browser.
+3. The Postman extension for Chrome.
